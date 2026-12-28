@@ -12,6 +12,10 @@ public class Employee
 
     public string Department { get; set; } = string.Empty;
 
+    public string JobTitle { get; set; } = string.Empty;
+
+    public string Location { get; set; } = string.Empty;
+
     public DateOnly HireDate { get; set; }
 
     public bool IsActive { get; set; } = true;

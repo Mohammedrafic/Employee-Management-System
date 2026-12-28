@@ -21,6 +21,12 @@ public class EmployeeCreateDto
     [MaxLength(100)]
     public string Department { get; set; } = string.Empty;
 
+    [MaxLength(100)]
+    public string JobTitle { get; set; } = string.Empty;
+
+    [MaxLength(100)]
+    public string Location { get; set; } = string.Empty;
+
     [Required]
     public DateOnly HireDate { get; set; }
 

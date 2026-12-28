@@ -1,10 +1,12 @@
 using Employee_Management_System.Business.Interfaces;
 using Employee_Management_System.Models;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace Employee_Management_System.Controllers;
 
 [ApiController]
+[Authorize]
 [Route("api/[controller]")]
 public class ProductsController(IProductService productService) : ControllerBase
 {
